@@ -30,7 +30,7 @@
     "specs": { "Ekran": "6.3\" OLED", "Xotira": "128 GB", "Kamera": "48 MP", "Batareya": "3582 mAh" }
   },
     {
-    "id": 11,
+    "id": 3,
     "slug": "Honor-x9d-12gb-256gb",
     "name": "Honor x9d 256gb",
     "brand": "Honor",
@@ -43,8 +43,22 @@
     "inStock": true,
     "description": "Honor X9d — 8GB RAM va 256GB ichki xotiraga ega zamonaviy smartfon. Katta displey, kuchli batareya, sifatli kamera va tezkor ishlash imkoniyatiga ega. Kundalik foydalanish, o‘yinlar va multimedia uchun qulay telefon."
 },
+ {
+    "id": 4,
+    "slug": "Honor-Choice-T20-8gb-256gb",
+    "name": "Honor Choice T20 256gb",
+    "brand": "Honor",
+    "category": "Telefonlar",
+    "price": 2500000,
+    "oldPrice": null,
+    "image": "images/products/honor-t20.jpg",
+    "rating": 4.6,
+    "reviews": 312,
+    "inStock": true,
+    "description": "Honor Choice T20 — 8GB RAM va 256GB xotiraga ega qulay va zamonaviy smartfon. Katta displey, kuchli batareya, sifatli kamera va kundalik foydalanish uchun yetarli unumdorlikka ega."
+},
   {
-    "id": 3,
+    "id": 5,
     "slug": "apple-airpods-pro-2",
     "name": "AirPods Pro 2",
     "brand": "Apple",
@@ -59,7 +73,7 @@
     "specs": { "Ulanish": "Bluetooth 5.3", "Ishlash vaqti": "30 soat", "Shovqin bosish": "Bor", "Suvga chidamlilik": "IPX4" }
   },
   {
-    "id": 4,
+    "id": 6,
     "slug": "dr-dre-studio-headphones",
     "name": "Beats Solo3 Wireless",
     "brand": "Dr. Dre",
@@ -74,7 +88,7 @@
     "specs": { "Ulanish": "Bluetooth 5.2 / Simsiz", "Ishlash vaqti": "40 soat", "Mikrofon": "Bor", "Og'irligi": "260 g" }
   },
   {
-    "id": 5,
+    "id": 7,
     "slug": "rolex-fit-3-watch",
     "name": "Rolex",
     "brand": "Rolex",
@@ -89,7 +103,7 @@
     "specs": { "Ekran": "1.6\" AMOLED", "Batareya": "10 kun", "Suvga chidamlilik": "5 ATM", "Datchiklar": "Puls, SpO2" }
   },
   {
-    "id": 6,
+    "id": 8,
     "slug": "Apple-elite-watch",
     "name": "Apple Watch Ultra 4",
     "brand": "Apple",
@@ -104,7 +118,7 @@
     "specs": { "Ekran": "1.4\" AMOLED", "Batareya": "7 kun", "GPS": "Bor", "Korpus": "Zanglamaydigan po'lat" }
   },
   {
-    "id": 7,
+    "id": 9,
     "slug": "MacBook-Air-M1",
     "name": "MacBook Air M1",
     "brand": "Apple",
@@ -119,7 +133,7 @@
     "specs": { "Ekran": "15.6\" FHD", "Protsessor": "8 yadroli", "RAM": "16 GB", "SSD": "512 GB" }
   },
   {
-    "id": 8,
+    "id": 10,
     "slug": "lenovo-ThinkPad-X9",
     "name": "Lenovo ThinkPad X9",
     "brand": "Lenovo",
@@ -134,7 +148,7 @@
     "specs": { "Ekran": "17.3\" \"144Hz", "Videokarta": "Diskret, 8 GB", "RAM": "32 GB", "SSD": "1 TB" }
   },
   {
-    "id": 9,
+    "id": 11,
     "slug": "hoco-powerbank-20000",
     "name": "Hoco Powerbank 20000 mAh",
     "brand": "Hoco",
@@ -149,7 +163,7 @@
     "specs": { "Quvvat": "20000 mAh", "Portlar": "USB-C, USB-A", "Tez zaryadlash": "Bor", "Og'irligi": "400 g" }
   },
   {
-    "id": 10,
+    "id": 12,
     "slug": "hoco-wireless-charger",
     "name": "Hoco Simsiz zaryadlovchi",
     "brand": "Hoco",
