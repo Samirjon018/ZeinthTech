@@ -79,6 +79,28 @@
       "Batareya": "5000 mAh"
     }
   },
+
+  {
+  "id": 41,
+  "slug": "honor-600-8gb-256gb",
+  "name": "Honor 600 256GB",
+  "brand": "Honor",
+  "category": "Telefonlar",
+  "price": 6650000,
+  "oldPrice": 7000000,
+  "image": "images/products/honor-600.jpg",
+  "rating": 4.8,
+  "reviews": 342,
+  "inStock": true,
+  "description": "Snapdragon 7 Gen 4 protsessori, 200 MP asosiy kamera, 7000 mAh sig'imli batareya va IP68/IP69K himoyasiga ega zamonaviy smartfon.",
+  "specs": {
+    "Ekran": "6.57\" AMOLED, 120Hz",
+    "Xotira": "8/256 GB",
+    "Kamera": "200 MP + 12 MP",
+    "Batareya": "7000 mAh (80W)"
+  }
+},
+
   {
     "id": 5,
     "slug": "apple-airpods-pro-2",
@@ -498,5 +520,307 @@
       "LED indikator": "Bor",
       "Og'irligi": "250 g"
     }
+  },
+
+  {
+    "id": 26,
+    "slug": "samsung-galaxy-s25-ultra-256gb",
+    "name": "Samsung Galaxy S25 Ultra 256GB",
+    "brand": "Samsung",
+    "category": "Telefonlar",
+    "price": 14800000,
+    "oldPrice": 16200000,
+    "image": "images/products/phone-7.jpg",
+    "rating": 4.9,
+    "reviews": 642,
+    "inStock": true,
+    "description": "Titan korpus, o'rnatilgan S-Pen, 200 MP asosiy kamera va Snapdragon 8 Elite protsessoriga ega flagman smartfon.",
+    "specs": {
+      "Ekran": "6.9\" Dynamic AMOLED 2X, 120Hz",
+      "Xotira": "12/256 GB",
+      "Kamera": "200 MP + 50 MP + 50 MP",
+      "Batareya": "5000 mAh"
+    }
+  },
+  {
+    "id": 27,
+    "slug": "samsung-galaxy-a55-5g-256gb",
+    "name": "Samsung Galaxy A55 5G 256GB",
+    "brand": "Samsung",
+    "category": "Telefonlar",
+    "price": 4650000,
+    "oldPrice": 5100000,
+    "image": "images/products/phone-6.jpg",
+    "rating": 4.8,
+    "reviews": 830,
+    "inStock": true,
+    "description": "Metall ramka, IP67 suvdan himoya va yorqin Super AMOLED displeyga ega o'rta segmentdagi eng ommabop smartfon.",
+    "specs": {
+      "Ekran": "6.6\" Super AMOLED, 120Hz",
+      "Xotira": "8/256 GB",
+      "Kamera": "50 MP OIS",
+      "Batareya": "5000 mAh"
+    }
+  },
+  {
+    "id": 28,
+    "slug": "redmi-note-14-pro-256gb",
+    "name": "Redmi Note 14 Pro 256GB",
+    "brand": "Xiaomi",
+    "category": "Telefonlar",
+    "price": 3450000,
+    "oldPrice": 3850000,
+    "image": "images/products/phone-7.jpg",
+    "rating": 4.7,
+    "reviews": 715,
+    "inStock": true,
+    "description": "200 MP kamera, 120Hz AMOLED ekran va tezkor quvvatlashga ega hamyonbop smartfon.",
+    "specs": {
+      "Ekran": "6.67\" AMOLED, 120Hz",
+      "Xotira": "8/256 GB",
+      "Kamera": "200 MP OIS",
+      "Batareya": "5110 mAh"
+    }
+  },
+  {
+    "id": 29,
+    "slug": "samsung-galaxy-buds-3-pro",
+    "name": "Samsung Galaxy Buds 3 Pro",
+    "brand": "Samsung",
+    "category": "Quloqchinlar",
+    "price": 2150000,
+    "oldPrice": 2490000,
+    "image": "images/products/earbuds-2.jpg",
+    "rating": 4.8,
+    "reviews": 389,
+    "inStock": true,
+    "description": "Aqlli faol shovqin bosish (ANC), ikki tomonlama dinamiklar va zamonaviy LED yoritgichli dizaynga ega simsiz quloqchin.",
+    "specs": {
+      "Ulanish": "Bluetooth 5.4",
+      "Ishlash vaqti": "30 soat",
+      "Shovqin bosish": "Faol ANC",
+      "Suvga chidamlilik": "IP57"
+    }
+  },
+  {
+    "id": 30,
+    "slug": "sony-wh-1000xm5",
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Quloqchinlar",
+    "price": 3950000,
+    "oldPrice": 4400000,
+    "image": "images/products/headphone-3.jpg",
+    "rating": 4.9,
+    "reviews": 612,
+    "inStock": true,
+    "description": "Bozordagi eng kuchli shovqin bosish tizimi va studiya darajasidagi toza ovozga ega premium quloqchin.",
+    "specs": {
+      "Ulanish": "Bluetooth 5.2 / 3.5mm",
+      "Ishlash vaqti": "30 soat",
+      "Shovqin bosish": "8 mikrofonga ega ANC",
+      "Og'irligi": "250 g"
+    }
+  },
+  {
+    "id": 31,
+    "slug": "jbl-tune-720bt",
+    "name": "JBL Tune 720BT",
+    "brand": "JBL",
+    "category": "Quloqchinlar",
+    "price": 780000,
+    "oldPrice": 890000,
+    "image": "images/products/headphone-4.jpg",
+    "rating": 4.7,
+    "reviews": 540,
+    "inStock": true,
+    "description": "JBL Pure Bass ovozi va bir quvvatlashda 76 soatgacha ishlaydigan yengil, buklanuvchi simsiz quloqchin.",
+    "specs": {
+      "Ulanish": "Bluetooth 5.3",
+      "Ishlash vaqti": "76 soat",
+      "Mikrofon": "Bor",
+      "Og'irligi": "220 g"
+    }
+  },
+  {
+    "id": 32,
+    "slug": "samsung-galaxy-watch-7-44mm",
+    "name": "Samsung Galaxy Watch 7 44mm",
+    "brand": "Samsung",
+    "category": "Soatlar",
+    "price": 3250000,
+    "oldPrice": 3600000,
+    "image": "images/products/watch-3.jpg",
+    "rating": 4.8,
+    "reviews": 345,
+    "inStock": true,
+    "description": "Sapfir shisha, ikki chastotali aniq GPS va sog'liqni kuzatuvchi BioActive datchigiga ega zamonaviy smart-soat.",
+    "specs": {
+      "Ekran": "1.5\" Super AMOLED",
+      "Batareya": "40 soat",
+      "Suvga chidamlilik": "5 ATM + IP68",
+      "Datchiklar": "Puls, EKG, SpO2, GPS"
+    }
+  },
+  {
+    "id": 33,
+    "slug": "huawei-watch-gt-5-46mm",
+    "name": "Huawei Watch GT 5 46mm",
+    "brand": "Huawei",
+    "category": "Soatlar",
+    "price": 2790000,
+    "oldPrice": 3100000,
+    "image": "images/products/watch-5.jpg",
+    "rating": 4.9,
+    "reviews": 478,
+    "inStock": true,
+    "description": "Klassik dizayn, zanglamaydigan po'lat korpus va 14 kungacha quvvat ushlab turadigan smart-soat.",
+    "specs": {
+      "Ekran": "1.43\" AMOLED",
+      "Batareya": "14 kun",
+      "Suvga chidamlilik": "5 ATM + IP69K",
+      "Datchiklar": "TruSense, Puls, SpO2, GPS"
+    }
+  },
+  {
+    "id": 34,
+    "slug": "xiaomi-smart-band-9",
+    "name": "Xiaomi Smart Band 9",
+    "brand": "Xiaomi",
+    "category": "Soatlar",
+    "price": 450000,
+    "oldPrice": 520000,
+    "image": "images/products/watch-6.jpg",
+    "rating": 4.8,
+    "reviews": 920,
+    "inStock": true,
+    "description": "Alyuminiy ramkali, 1200 nit yorqin AMOLED ekranli va 21 kungacha ishlaydigan hamyonbop fitnes-braslet.",
+    "specs": {
+      "Ekran": "1.62\" AMOLED, 60Hz",
+      "Batareya": "21 kun",
+      "Suvga chidamlilik": "5 ATM",
+      "Datchiklar": "Puls, SpO2, Uyqu monitoringi"
+    }
+  },
+  {
+    "id": 35,
+    "slug": "apple-20w-usb-c-power-adapter",
+    "name": "Apple 20W USB-C Power Adapter",
+    "brand": "Apple",
+    "category": "Aksessuarlar",
+    "price": 280000,
+    "oldPrice": 330000,
+    "image": "images/products/charge-2.jpg",
+    "rating": 4.9,
+    "reviews": 1120,
+    "inStock": true,
+    "description": "iPhone va iPad qurilmalarini 30 daqiqada 50% gacha xavfsiz quvvatlaydigan original zaryadlovchi adapter.",
+    "specs": {
+      "Quvvat": "20W",
+      "Port": "USB Type-C",
+      "Tez zaryadlash": "Power Delivery (PD)",
+      "Rangi": "Oq"
+    }
+  },
+  {
+    "id": 36,
+    "slug": "logitech-mx-master-3s",
+    "name": "Logitech MX Master 3S",
+    "brand": "Logitech",
+    "category": "Aksessuarlar",
+    "price": 1290000,
+    "oldPrice": 1450000,
+    "image": "images/products/mouse-1.jpg",
+    "rating": 4.9,
+    "reviews": 510,
+    "inStock": true,
+    "description": "Dasturchilar va dizaynerlar uchun ergonomik shaklga, 8000 DPI sensorga va shovqinsiz tugmalarga ega simsiz sichqoncha.",
+    "specs": {
+      "Ulanish": "Bluetooth / Logi Bolt USB",
+      "Sensor": "8000 DPI (har qanday yuzada)",
+      "Batareya": "70 kun",
+      "Rangi": "Grafit"
+    }
+  },
+  {
+    "id": 37,
+    "slug": "apple-ipad-air-11-m2-128gb",
+    "name": "Apple iPad Air 11 M2 128GB",
+    "brand": "Apple",
+    "category": "Planshetlar",
+    "price": 7650000,
+    "oldPrice": 8400000,
+    "image": "images/products/tablet-1.jpg",
+    "rating": 4.9,
+    "reviews": 415,
+    "inStock": true,
+    "description": "Kuchli Apple M2 chipi, yorqin Liquid Retina displeyi va Apple Pencil Pro qo'llab-quvvatloviga ega yengil planshet.",
+    "specs": {
+      "Ekran": "11\" Liquid Retina",
+      "Protsessor": "Apple M2",
+      "Xotira": "128 GB",
+      "Kamera": "12 MP"
+    }
+  },
+  {
+    "id": 38,
+    "slug": "samsung-galaxy-tab-s9-fe-128gb",
+    "name": "Samsung Galaxy Tab S9 FE 128GB",
+    "brand": "Samsung",
+    "category": "Planshetlar",
+    "price": 5150000,
+    "oldPrice": 5700000,
+    "image": "images/products/tablet-2.jpg",
+    "rating": 4.8,
+    "reviews": 360,
+    "inStock": true,
+    "description": "To'plamda S-Pen stilusi bilan keladigan, IP68 suvdan himoyalangan o'qish va chizish uchun qulay planshet.",
+    "specs": {
+      "Ekran": "10.9\" IPS LCD, 90Hz",
+      "Xotira": "6/128 GB",
+      "Batareya": "8000 mAh",
+      "Stilus": "S-Pen to'plamda bor"
+    }
+  },
+  {
+    "id": 39,
+    "slug": "lg-ultragear-24gs60f-180hz",
+    "name": "LG UltraGear 24\" 180Hz Gaming Monitor",
+    "brand": "LG",
+    "category": "Monitorlar",
+    "price": 2150000,
+    "oldPrice": 2450000,
+    "image": "images/products/monitor-1.jpg",
+    "rating": 4.8,
+    "reviews": 295,
+    "inStock": true,
+    "description": "1ms javob vaqti, 180Hz yangilanish chastotasi va HDR10 qo'llab-quvvatloviga ega tezkor IPS o'yin monitori.",
+    "specs": {
+      "Ekran": "23.8\" Full HD IPS",
+      "Chastota": "180Hz",
+      "Javob vaqti": "1ms (GtG)",
+      "Portlar": "HDMI, DisplayPort"
+    }
+  },
+  {
+    "id": 40,
+    "slug": "xiaomi-gaming-monitor-g27i",
+    "name": "Xiaomi Gaming Monitor G27i 27\"",
+    "brand": "Xiaomi",
+    "category": "Monitorlar",
+    "price": 1950000,
+    "oldPrice": 2200000,
+    "image": "images/products/monitor-2.jpg",
+    "rating": 4.7,
+    "reviews": 410,
+    "inStock": true,
+    "description": "Katta 27 dyuymli IPS ekran, 165Hz chastota va FreeSync texnologiyasiga ega hamyonbop monitor.",
+    "specs": {
+      "Ekran": "27\" Full HD Fast IPS",
+      "Chastota": "165Hz",
+      "Javob vaqti": "1ms (GtG)",
+      "Portlar": "HDMI 2.0, DisplayPort 1.4"
+    }
   }
+  
 ]
