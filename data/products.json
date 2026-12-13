@@ -132,15 +132,115 @@
     "description": "O'qish, ish va ofis vazifalari uchun yengil va tez noutbuk.",
     "specs": { "Ekran": "15.6\" FHD", "Protsessor": "8 yadroli", "RAM": "16 GB", "SSD": "512 GB" }
   },
+ {
+  "id": 10,
+  "slug": "macbook-pro-m5",
+  "name": "MacBook Pro M5",
+  "brand": "Apple",
+  "category": "Noutbuklar",
+  "price": 30999000,
+  "oldPrice": 33699000,
+  "image": "images/products/Laptop-5.jpg",
+  "rating": 4.9,
+  "reviews": 664,
+  "inStock": true,
+  "description": "Apple M5 chipi, 14.2 dyuymli Liquid Retina XDR displeyi va uzoq avtonom ishlashga ega kumushrang (Silver) MacBook Pro.",
+  "specs": {
+    "Ekran": "14.2\" Liquid Retina XDR, 120Hz ProMotion",
+    "Videokarta": "Integratsiyalashgan Apple M5 GPU",
+    "RAM": "24 GB",
+    "SSD": "1 TB"
+  }
+},
   {
-    "id": 10,
+    "id": 11,
+    "slug": "lenovo-ideapad-slim-3-15",
+    "name": "Lenovo IdeaPad Slim 3 15",
+    "brand": "Lenovo",
+    "category": "Noutbuklar",
+    "price": 6200000,
+    "oldPrice": 6900000,
+    "image": "images/products/Laptop-6.jpg",
+    "rating": 4.7,
+    "reviews": 318,
+    "inStock": true,
+    "description": "O'qish, ofis dasturlari va kundalik vazifalar uchun yengil, tezkor va hamyonbop noutbuk.",
+    "specs": {
+      "Ekran": "15.6\" Full HD IPS, 60Hz",
+      "Videokarta": "Integratsiyalashgan Intel UHD Graphics",
+      "RAM": "16 GB",
+      "SSD": "512 GB"
+    }
+  },
+  {
+    "id": 12,
+    "slug": "asus-vivobook-15-x1504",
+    "name": "ASUS VivoBook 15",
+    "brand": "ASUS",
+    "category": "Noutbuklar",
+    "price": 6850000,
+    "oldPrice": 7500000,
+    "image": "images/products/Laptop-7.jpg",
+    "rating": 4.8,
+    "reviews": 412,
+    "inStock": true,
+    "description": "180 darajaga ochiluvchi qopqoq, ko'zni himoyalovchi ekran va zamonaviy dizaynga ega universal noutbuk.",
+    "specs": {
+      "Ekran": "15.6\" Full HD, 60Hz",
+      "Videokarta": "Integratsiyalashgan Intel Iris Xe",
+      "RAM": "16 GB",
+      "SSD": "512 GB"
+    }
+  },
+  {
+    "id": 13,
+    "slug": "hp-250-g9",
+    "name": "HP 250 G9",
+    "brand": "HP",
+    "category": "Noutbuklar",
+    "price": 5400000,
+    "oldPrice": 6100000,
+    "image": "images/products/Laptop-8.jpg",
+    "rating": 4.6,
+    "reviews": 245,
+    "inStock": true,
+    "description": "Talabalar va ofis xodimlari uchun ishonchli, barcha kerakli portlarga ega klassik ishchi noutbuk.",
+    "specs": {
+      "Ekran": "15.6\" Full HD, Anti-Glare",
+      "Videokarta": "Integratsiyalashgan Intel UHD Graphics",
+      "RAM": "8 GB",
+      "SSD": "512 GB"
+    }
+  },
+  {
+    "id": 14,
+    "slug": "acer-aspire-3-a315",
+    "name": "Acer Aspire 3 A315",
+    "brand": "Acer",
+    "category": "Noutbuklar",
+    "price": 5800000,
+    "oldPrice": 6400000,
+    "image": "images/products/Laptop-9.jpg",
+    "rating": 4.7,
+    "reviews": 289,
+    "inStock": true,
+    "description": "Ryzen protsessori va uzoq vaqt qizimasdan ishlashi bilan ajralib turadigan hamyonbop model.",
+    "specs": {
+      "Ekran": "15.6\" Full HD, 60Hz",
+      "Videokarta": "Integratsiyalashgan AMD Radeon Graphics",
+      "RAM": "16 GB",
+      "SSD": "512 GB"
+    }
+  },
+  {
+    "id": 15,
     "slug": "lenovo-ThinkPad-X9",
     "name": "Lenovo ThinkPad X9",
     "brand": "Lenovo",
     "category": "Noutbuklar",
     "price": 22800000,
     "oldPrice": 28500000,
-    "image": "images/products/laptop-2.jpg",
+    "image": "images/products/Laptop2.jpg",
     "rating": 4.9,
     "reviews": 264,
     "inStock": true,
@@ -148,7 +248,7 @@
     "specs": { "Ekran": "17.3\" \"144Hz", "Videokarta": "Diskret, 8 GB", "RAM": "32 GB", "SSD": "1 TB" }
   },
  {
-  "id": 11,
+  "id": 16,
   "slug": "msi-gf63-thin-11th-gen-gaming-laptop",
   "name": "MSI GF63 Thin 11th Gen Gaming Laptop",
   "brand": "MSI",
@@ -168,14 +268,14 @@
   }
 },
 {
-  "id":12,
+  "id":17,
   "slug": "asus-tuf-gaming-f15",
   "name": "ASUS TUF Gaming F15",
   "brand": "ASUS",
   "category": "Noutbuklar",
   "price": 8900000,
   "oldPrice": 9500000,
-  "image": "images/products/laptop-4.jpg",
+  "image": "images/products/Laptop-4.jpg",
   "rating": 4.7,
   "reviews": 289,
   "inStock": true,
@@ -188,7 +288,7 @@
   }
 },
   {
-    "id": 13,
+    "id": 18,
     "slug": "hoco-powerbank-20000",
     "name": "Hoco Powerbank 20000 mAh",
     "brand": "Hoco",
@@ -203,7 +303,7 @@
     "specs": { "Quvvat": "20000 mAh", "Portlar": "USB-C, USB-A", "Tez zaryadlash": "Bor", "Og'irligi": "400 g" }
   },
   {
-    "id": 14,
+    "id": 19,
     "slug": "hoco-wireless-charger",
     "name": "Hoco Simsiz zaryadlovchi",
     "brand": "Hoco",
