@@ -45,7 +45,7 @@
   </header>
 
 
-   <main class="container" id="catalog">
+     <main class="container" id="catalog">
     <div class="section-head">
       <span class="eyebrow">ZenithTech</span>
       <h2>Mahsulotlar katalogi</h2>
@@ -59,13 +59,43 @@
         <option value="price-desc">Narx: qimmatdan arzonga</option>
         <option value="rating">Reyting bo'yicha</option>
       </select>
+      <button type="button" class="filter-toggle" id="filter-toggle" aria-expanded="false">
+        ⚙ Filtrlar <span id="filter-count" class="cart-count" hidden>0</span>
+      </button>
+    </div>
+
+    <div class="filters" id="filters" hidden>
+      <div class="filter-group">
+        <span class="filter-label">Narx (so'm)</span>
+        <div class="price-inputs">
+          <input type="number" id="price-min" min="0" placeholder="dan">
+          <span>—</span>
+          <input type="number" id="price-max" min="0" placeholder="gacha">
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Brend</span>
+        <div id="brand-list" class="brand-list"></div>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Qo'shimcha</span>
+        <label class="check"><input type="checkbox" id="only-discount"> Faqat chegirmalilar</label>
+        <label class="check"><input type="checkbox" id="only-stock"> Faqat sotuvda borlar</label>
+      </div>
+
+      <button type="button" class="link-btn" id="filter-reset">Filtrlarni tozalash</button>
     </div>
 
     <div id="categories" class="categories"></div>
     <p id="result-count" class="result-count"></p>
 
-    <div id="product-grid" class="product-grid"></div>
-        <section class="viewed-section" id="viewed-section" hidden>
+    <div id="product-grid" class="product-grid">
+      <p class="empty">Mahsulotlar yuklanmoqda...</p>
+    </div>
+
+    <section class="viewed-section" id="viewed-section" hidden>
       <h3>Siz ko'rgan mahsulotlar</h3>
       <div class="viewed-row" id="viewed-row"></div>
     </section>
