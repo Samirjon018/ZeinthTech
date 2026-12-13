@@ -82,7 +82,7 @@
     "oldPrice": 3500000,
     "image": "images/products/headphone-2.jpg",
     "rating": 4.7,
-    "reviews": 148,
+    "reviews": 324,
     "inStock": true,
     "description": "Musiqa va o'yinlar uchun chuqur bas va yumshoq quloq qoplamali quloqchin.",
     "specs": { "Ulanish": "Bluetooth 5.2 / Simsiz", "Ishlash vaqti": "40 soat", "Mikrofon": "Bor", "Og'irligi": "260 g" }
@@ -112,7 +112,7 @@
     "oldPrice": 9620000,
     "image": "images/products/watch-2.jpg",
     "rating": 4.8,
-    "reviews": 97,
+    "reviews": 397,
     "inStock": true,
     "description": "Premium dizayn, GPS va uzoq ishlaydigan batareya.",
     "specs": { "Ekran": "1.4\" AMOLED", "Batareya": "7 kun", "GPS": "Bor", "Korpus": "Zanglamaydigan po'lat" }
@@ -127,7 +127,7 @@
     "oldPrice": null,
     "image": "images/products/laptop-1.jpg",
     "rating": 4.6,
-    "reviews": 121,
+    "reviews": 521,
     "inStock": true,
     "description": "O'qish, ish va ofis vazifalari uchun yengil va tez noutbuk.",
     "specs": { "Ekran": "15.6\" FHD", "Protsessor": "8 yadroli", "RAM": "16 GB", "SSD": "512 GB" }
@@ -142,13 +142,53 @@
     "oldPrice": 28500000,
     "image": "images/products/laptop-2.jpg",
     "rating": 4.9,
-    "reviews": 64,
+    "reviews": 264,
     "inStock": true,
     "description": "Zamonaviy o'yinlar uchun kuchli videokarta va tez ekran.",
     "specs": { "Ekran": "17.3\" \"144Hz", "Videokarta": "Diskret, 8 GB", "RAM": "32 GB", "SSD": "1 TB" }
   },
+ {
+  "id": 11,
+  "slug": "msi-gf63-thin-11th-gen-gaming-laptop",
+  "name": "MSI GF63 Thin 11th Gen Gaming Laptop",
+  "brand": "MSI",
+  "category": "Noutbuklar",
+  "price": 6500000,
+  "oldPrice": 7200000,
+  "image": "images/products/Msi.jpg",
+  "rating": 4.9,
+  "reviews": 311,
+  "inStock": true,
+  "description": "Yengil va qulay o'yin noutbuki. 1080p o'yinlar uchun optimal grafik va tezkor ishlash.",
+  "specs": {
+    "Ekran": "15.6\" FullHD 144Hz",
+    "Videokarta": "NVIDIA GeForce RTX 3050 4GB",
+    "RAM": "16 GB DDR4",
+    "SSD": "512 GB NVMe"
+  }
+},
+{
+  "id":12,
+  "slug": "asus-tuf-gaming-f15",
+  "name": "ASUS TUF Gaming F15",
+  "brand": "ASUS",
+  "category": "Noutbuklar",
+  "price": 8900000,
+  "oldPrice": 9500000,
+  "image": "images/products/laptop-4.jpg",
+  "rating": 4.7,
+  "reviews": 289,
+  "inStock": true,
+  "description": "Kuchli o'yin noutbuki. Zamonaviy dizayn va tez ishlash.",
+  "specs": {
+    "Ekran": "15.6\" FullHD 144Hz",
+    "Videokarta": "NVIDIA GeForce RTX 3050 4GB",
+    "RAM": "16 GB DDR4",
+    "SSD": "512 GB NVMe"
+  }
+},
   {
-    "id": 11,
+    "id": 13,
     "slug": "hoco-powerbank-20000",
     "name": "Hoco Powerbank 20000 mAh",
     "brand": "Hoco",
@@ -163,7 +203,7 @@
     "specs": { "Quvvat": "20000 mAh", "Portlar": "USB-C, USB-A", "Tez zaryadlash": "Bor", "Og'irligi": "400 g" }
   },
   {
-    "id": 12,
+    "id": 14,
     "slug": "hoco-wireless-charger",
     "name": "Hoco Simsiz zaryadlovchi",
     "brand": "Hoco",
