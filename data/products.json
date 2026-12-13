@@ -12,7 +12,12 @@
     "reviews": 714,
     "inStock": true,
     "description": "Yuqori darajadagi smartfon: yorqin OLED ekran, kuchli kamera va kun bo'yi yetadigan batareya.",
-    "specs": { "Ekran": "6.7\"  XDR OLED", "Xotira": "128 GB", "Kamera": "48 MP", "Batareya": "4323 mAh" }
+    "specs": {
+      "Ekran": "6.7\" XDR OLED",
+      "Xotira": "128 GB",
+      "Kamera": "48 MP",
+      "Batareya": "4323 mAh"
+    }
   },
   {
     "id": 2,
@@ -27,12 +32,17 @@
     "reviews": 589,
     "inStock": true,
     "description": "Kuchli protsessor, ajoyib kamera tizimi va uzoq ishlaydigan batareya bilan zamonaviy smartfon.",
-    "specs": { "Ekran": "6.3\" OLED", "Xotira": "128 GB", "Kamera": "48 MP", "Batareya": "3582 mAh" }
+    "specs": {
+      "Ekran": "6.3\" OLED",
+      "Xotira": "128 GB",
+      "Kamera": "48 MP",
+      "Batareya": "3582 mAh"
+    }
   },
-    {
+  {
     "id": 3,
     "slug": "Honor-x9d-12gb-256gb",
-    "name": "Honor x9d 256gb",
+    "name": "Honor X9d 256GB",
     "brand": "Honor",
     "category": "Telefonlar",
     "price": 4900000,
@@ -41,12 +51,18 @@
     "rating": 4.7,
     "reviews": 499,
     "inStock": true,
-    "description": "Honor X9d — 8GB RAM va 256GB ichki xotiraga ega zamonaviy smartfon. Katta displey, kuchli batareya, sifatli kamera va tezkor ishlash imkoniyatiga ega. Kundalik foydalanish, o‘yinlar va multimedia uchun qulay telefon."
-},
- {
+    "description": "Honor X9d — 8GB RAM va 256GB ichki xotiraga ega zamonaviy smartfon. Katta displey, kuchli batareya, sifatli kamera va tezkor ishlash imkoniyatiga ega.",
+    "specs": {
+      "Ekran": "6.78\" AMOLED",
+      "Xotira": "8/256 GB",
+      "Kamera": "108 MP",
+      "Batareya": "5800 mAh"
+    }
+  },
+  {
     "id": 4,
     "slug": "Honor-Choice-T20-8gb-256gb",
-    "name": "Honor Choice T20 256gb",
+    "name": "Honor Choice T20 256GB",
     "brand": "Honor",
     "category": "Telefonlar",
     "price": 2500000,
@@ -55,8 +71,14 @@
     "rating": 4.6,
     "reviews": 312,
     "inStock": true,
-    "description": "Honor Choice T20 — 8GB RAM va 256GB xotiraga ega qulay va zamonaviy smartfon. Katta displey, kuchli batareya, sifatli kamera va kundalik foydalanish uchun yetarli unumdorlikka ega."
-},
+    "description": "Honor Choice T20 — 8GB RAM va 256GB xotiraga ega qulay va zamonaviy smartfon. Katta displey, kuchli batareya va kundalik foydalanish uchun yetarli unumdorlikka ega.",
+    "specs": {
+      "Ekran": "6.7\" IPS LCD",
+      "Xotira": "8/256 GB",
+      "Kamera": "50 MP",
+      "Batareya": "5000 mAh"
+    }
+  },
   {
     "id": 5,
     "slug": "apple-airpods-pro-2",
@@ -70,7 +92,12 @@
     "reviews": 532,
     "inStock": true,
     "description": "Shovqinni kamaytirish funksiyasi bilan ixcham simsiz quloqchinlar.",
-    "specs": { "Ulanish": "Bluetooth 5.3", "Ishlash vaqti": "30 soat", "Shovqin bosish": "Bor", "Suvga chidamlilik": "IPX4" }
+    "specs": {
+      "Ulanish": "Bluetooth 5.3",
+      "Ishlash vaqti": "30 soat",
+      "Shovqin bosish": "Bor",
+      "Suvga chidamlilik": "IPX4"
+    }
   },
   {
     "id": 6,
@@ -85,7 +112,12 @@
     "reviews": 324,
     "inStock": true,
     "description": "Musiqa va o'yinlar uchun chuqur bas va yumshoq quloq qoplamali quloqchin.",
-    "specs": { "Ulanish": "Bluetooth 5.2 / Simsiz", "Ishlash vaqti": "40 soat", "Mikrofon": "Bor", "Og'irligi": "260 g" }
+    "specs": {
+      "Ulanish": "Bluetooth 5.2 / Simsiz",
+      "Ishlash vaqti": "40 soat",
+      "Mikrofon": "Bor",
+      "Og'irligi": "260 g"
+    }
   },
   {
     "id": 7,
@@ -100,7 +132,12 @@
     "reviews": 276,
     "inStock": true,
     "description": "Sport va kundalik hayot uchun: yurak urishi, qadam va uyqu kuzatuvi.",
-    "specs": { "Ekran": "1.6\" AMOLED", "Batareya": "10 kun", "Suvga chidamlilik": "5 ATM", "Datchiklar": "Puls, SpO2" }
+    "specs": {
+      "Ekran": "1.6\" AMOLED",
+      "Batareya": "10 kun",
+      "Suvga chidamlilik": "5 ATM",
+      "Datchiklar": "Puls, SpO2"
+    }
   },
   {
     "id": 8,
@@ -115,7 +152,12 @@
     "reviews": 397,
     "inStock": true,
     "description": "Premium dizayn, GPS va uzoq ishlaydigan batareya.",
-    "specs": { "Ekran": "1.4\" AMOLED", "Batareya": "7 kun", "GPS": "Bor", "Korpus": "Zanglamaydigan po'lat" }
+    "specs": {
+      "Ekran": "1.4\" AMOLED",
+      "Batareya": "7 kun",
+      "GPS": "Bor",
+      "Korpus": "Zanglamaydigan po'lat"
+    }
   },
   {
     "id": 9,
@@ -130,28 +172,33 @@
     "reviews": 521,
     "inStock": true,
     "description": "O'qish, ish va ofis vazifalari uchun yengil va tez noutbuk.",
-    "specs": { "Ekran": "15.6\" FHD", "Protsessor": "8 yadroli", "RAM": "16 GB", "SSD": "512 GB" }
+    "specs": {
+      "Ekran": "13.3\" Retina",
+      "Protsessor": "Apple M1 (8 yadroli)",
+      "RAM": "16 GB",
+      "SSD": "512 GB"
+    }
   },
- {
-  "id": 10,
-  "slug": "macbook-pro-m5",
-  "name": "MacBook Pro M5",
-  "brand": "Apple",
-  "category": "Noutbuklar",
-  "price": 30999000,
-  "oldPrice": 33699000,
-  "image": "images/products/Laptop-5.jpg",
-  "rating": 4.9,
-  "reviews": 664,
-  "inStock": true,
-  "description": "Apple M5 chipi, 14.2 dyuymli Liquid Retina XDR displeyi va uzoq avtonom ishlashga ega kumushrang (Silver) MacBook Pro.",
-  "specs": {
-    "Ekran": "14.2\" Liquid Retina XDR, 120Hz ProMotion",
-    "Videokarta": "Integratsiyalashgan Apple M5 GPU",
-    "RAM": "24 GB",
-    "SSD": "1 TB"
-  }
-},
+  {
+    "id": 10,
+    "slug": "macbook-pro-m5",
+    "name": "MacBook Pro M5",
+    "brand": "Apple",
+    "category": "Noutbuklar",
+    "price": 30999000,
+    "oldPrice": 33699000,
+    "image": "images/products/Laptop-5.jpg",
+    "rating": 4.9,
+    "reviews": 664,
+    "inStock": true,
+    "description": "Apple M5 chipi, 14.2 dyuymli Liquid Retina XDR displeyi va uzoq avtonom ishlashga ega kumushrang (Silver) MacBook Pro.",
+    "specs": {
+      "Ekran": "14.2\" Liquid Retina XDR, 120Hz ProMotion",
+      "Videokarta": "Integratsiyalashgan Apple M5 GPU",
+      "RAM": "24 GB",
+      "SSD": "1 TB"
+    }
+  },
   {
     "id": 11,
     "slug": "lenovo-ideapad-slim-3-15",
@@ -234,7 +281,67 @@
   },
   {
     "id": 15,
-    "slug": "lenovo-ThinkPad-X9",
+    "slug": "hp-victus-15-fa1",
+    "name": "HP Victus 15",
+    "brand": "HP",
+    "category": "Noutbuklar",
+    "price": 10800000,
+    "oldPrice": 11900000,
+    "image": "images/products/laptop-10.jpg",
+    "rating": 4.8,
+    "reviews": 512,
+    "inStock": true,
+    "description": "Zamonaviy o'yinlar va grafik dasturlar uchun RTX videokartali hamyonbop gaming noutbuk.",
+    "specs": {
+      "Ekran": "15.6\" Full HD IPS, 144Hz",
+      "Videokarta": "NVIDIA GeForce RTX 4050, 6 GB",
+      "RAM": "16 GB",
+      "SSD": "512 GB"
+    }
+  },
+  {
+    "id": 16,
+    "slug": "lenovo-legion-5-16irx9",
+    "name": "Lenovo Legion 5",
+    "brand": "Lenovo",
+    "category": "Noutbuklar",
+    "price": 19500000,
+    "oldPrice": 21800000,
+    "image": "images/products/laptop-11.jpg",
+    "rating": 4.9,
+    "reviews": 438,
+    "inStock": true,
+    "description": "Kuchli sovutish tizimi, yuqori chastotali ekran va RTX 4060 videokartasiga ega professional gaming noutbuk.",
+    "specs": {
+      "Ekran": "16\" WQXGA IPS, 165Hz",
+      "Videokarta": "NVIDIA GeForce RTX 4060, 8 GB",
+      "RAM": "16 GB",
+      "SSD": "1 TB"
+    }
+  },
+  {
+    "id": 17,
+    "slug": "asus-rog-strix-g16",
+    "name": "ASUS ROG Strix G16",
+    "brand": "ASUS",
+    "category": "Noutbuklar",
+    "price": 25400000,
+    "oldPrice": 27900000,
+    "image": "images/products/laptop-12.jpg",
+    "rating": 4.9,
+    "reviews": 589,
+    "inStock": true,
+    "description": "Kibersport va og'ir o'yinlar uchun mo'ljallangan, 240Hz ekranli va kuchli RTX 4070 videokartali flagman gaming noutbuk.",
+    "specs": {
+      "Ekran": "16\" QHD+ IPS, 240Hz",
+      "Videokarta": "NVIDIA GeForce RTX 4070, 8 GB",
+      "RAM": "32 GB",
+      "SSD": "1 TB"
+    }
+  },
+  {
+    "id": 18,
+    "slug": "lenovo-thinkpad-x9",
     "name": "Lenovo ThinkPad X9",
     "brand": "Lenovo",
     "category": "Noutbuklar",
@@ -244,51 +351,56 @@
     "rating": 4.9,
     "reviews": 264,
     "inStock": true,
-    "description": "Zamonaviy o'yinlar uchun kuchli videokarta va tez ekran.",
-    "specs": { "Ekran": "17.3\" \"144Hz", "Videokarta": "Diskret, 8 GB", "RAM": "32 GB", "SSD": "1 TB" }
+    "description": "Biznes va professional ishlar uchun o'ta yupqa alyuminiy korpusli, yorqin OLED ekranli premium ultrabuk.",
+    "specs": {
+      "Ekran": "14\" 2.8K OLED, 120Hz",
+      "Videokarta": "Integratsiyalashgan Intel Arc Graphics",
+      "RAM": "32 GB",
+      "SSD": "1 TB"
+    }
   },
- {
-  "id": 16,
-  "slug": "msi-gf63-thin-11th-gen-gaming-laptop",
-  "name": "MSI GF63 Thin 11th Gen Gaming Laptop",
-  "brand": "MSI",
-  "category": "Noutbuklar",
-  "price": 6500000,
-  "oldPrice": 7200000,
-  "image": "images/products/Msi.jpg",
-  "rating": 4.9,
-  "reviews": 311,
-  "inStock": true,
-  "description": "Yengil va qulay o'yin noutbuki. 1080p o'yinlar uchun optimal grafik va tezkor ishlash.",
-  "specs": {
-    "Ekran": "15.6\" FullHD 144Hz",
-    "Videokarta": "NVIDIA GeForce RTX 3050 4GB",
-    "RAM": "16 GB DDR4",
-    "SSD": "512 GB NVMe"
-  }
-},
-{
-  "id":17,
-  "slug": "asus-tuf-gaming-f15",
-  "name": "ASUS TUF Gaming F15",
-  "brand": "ASUS",
-  "category": "Noutbuklar",
-  "price": 8900000,
-  "oldPrice": 9500000,
-  "image": "images/products/Laptop-4.jpg",
-  "rating": 4.7,
-  "reviews": 289,
-  "inStock": true,
-  "description": "Kuchli o'yin noutbuki. Zamonaviy dizayn va tez ishlash.",
-  "specs": {
-    "Ekran": "15.6\" FullHD 144Hz",
-    "Videokarta": "NVIDIA GeForce RTX 3050 4GB",
-    "RAM": "16 GB DDR4",
-    "SSD": "512 GB NVMe"
-  }
-},
   {
-    "id": 18,
+    "id": 19,
+    "slug": "msi-gf63-thin-11th-gen-gaming-laptop",
+    "name": "MSI GF63 Thin 11th Gen Gaming Laptop",
+    "brand": "MSI",
+    "category": "Noutbuklar",
+    "price": 6500000,
+    "oldPrice": 7200000,
+    "image": "images/products/Msi.jpg",
+    "rating": 4.9,
+    "reviews": 311,
+    "inStock": true,
+    "description": "Yengil va qulay o'yin noutbuki. 1080p o'yinlar uchun optimal grafik va tezkor ishlash.",
+    "specs": {
+      "Ekran": "15.6\" FullHD 144Hz",
+      "Videokarta": "NVIDIA GeForce RTX 3050 4GB",
+      "RAM": "16 GB DDR4",
+      "SSD": "512 GB NVMe"
+    }
+  },
+  {
+    "id": 20,
+    "slug": "asus-tuf-gaming-f15",
+    "name": "ASUS TUF Gaming F15",
+    "brand": "ASUS",
+    "category": "Noutbuklar",
+    "price": 8900000,
+    "oldPrice": 9500000,
+    "image": "images/products/Laptop-4.jpg",
+    "rating": 4.7,
+    "reviews": 289,
+    "inStock": true,
+    "description": "Kuchli o'yin noutbuki. Zamonaviy dizayn va tez ishlash.",
+    "specs": {
+      "Ekran": "15.6\" FullHD 144Hz",
+      "Videokarta": "NVIDIA GeForce RTX 3050 4GB",
+      "RAM": "16 GB DDR4",
+      "SSD": "512 GB NVMe"
+    }
+  },
+  {
+    "id": 21,
     "slug": "hoco-powerbank-20000",
     "name": "Hoco Powerbank 20000 mAh",
     "brand": "Hoco",
@@ -300,10 +412,75 @@
     "reviews": 198,
     "inStock": true,
     "description": "Tez zaryadlash va ko'p portlar bilan katta quvvatli powerbank.",
-    "specs": { "Quvvat": "20000 mAh", "Portlar": "USB-C, USB-A", "Tez zaryadlash": "Bor", "Og'irligi": "400 g" }
+    "specs": {
+      "Quvvat": "20000 mAh",
+      "Portlar": "USB-C, USB-A",
+      "Tez zaryadlash": "Bor",
+      "Og'irligi": "400 g"
+    }
   },
   {
-    "id": 19,
+    "id": 22,
+    "slug": "xiaomi-mi-power-bank-3-pro-20000",
+    "name": "Xiaomi Mi Power Bank 3 Pro 20000mAh",
+    "brand": "Xiaomi",
+    "category": "Aksessuarlar",
+    "price": 420000,
+    "oldPrice": 480000,
+    "image": "images/products/powerbank-2.jpg",
+    "rating": 4.8,
+    "reviews": 625,
+    "inStock": true,
+    "description": "45W tezkor quvvatlash funksiyasiga ega, smartfonlar va ultrabuklarni quvvatlay oladigan sig'imli power bank.",
+    "specs": {
+      "Sig'imi": "20000 mAh",
+      "Quvvati": "45W Max (USB-C PD)",
+      "Portlar": "2x USB-A, 1x USB-C",
+      "Rangi": "To'q kulrang"
+    }
+  },
+  {
+    "id": 23,
+    "slug": "anker-powercore-10000-pd-redux",
+    "name": "Anker PowerCore 10000 PD Redux",
+    "brand": "Anker",
+    "category": "Aksessuarlar",
+    "price": 510000,
+    "oldPrice": 580000,
+    "image": "images/products/powerbank-3.jpg",
+    "rating": 4.9,
+    "reviews": 490,
+    "inStock": true,
+    "description": "Cho'ntakda olib yurish uchun juda ixcham, Power Delivery texnologiyali ishonchli va xavfsiz power bank.",
+    "specs": {
+      "Sig'imi": "10000 mAh",
+      "Quvvati": "25W Power Delivery",
+      "Portlar": "1x USB-A, 1x USB-C",
+      "Rangi": "Qora"
+    }
+  },
+  {
+    "id": 24,
+    "slug": "baseus-blade-100w-20000",
+    "name": "Baseus Blade 100W 20000mAh",
+    "brand": "Baseus",
+    "category": "Aksessuarlar",
+    "price": 890000,
+    "oldPrice": 990000,
+    "image": "images/products/powerbank-4.jpg",
+    "rating": 4.9,
+    "reviews": 374,
+    "inStock": true,
+    "description": "Noutbuklar va MacBook'larni to'liq quvvatlay oladigan 100W quvvatli, raqamli ekranli o'ta yupqa power bank.",
+    "specs": {
+      "Sig'imi": "20000 mAh",
+      "Quvvati": "100W Max (PD 3.0)",
+      "Portlar": "2x USB-C, 2x USB-A",
+      "Rangi": "Kumushrang"
+    }
+  },
+ {
+    "id": 25,
     "slug": "hoco-wireless-charger",
     "name": "Hoco Simsiz zaryadlovchi",
     "brand": "Hoco",
@@ -315,6 +492,11 @@
     "reviews": 87,
     "inStock": true,
     "description": "Tez va qulay simsiz zaryadlash uchun zamonaviy dizaynli zaryadlovchi.",
-    "specs": { "Quvvat": "15W", "Ulanish": "Qi standart", "LED indikator": "Bor", "Og'irligi": "250 g" }
+    "specs": {
+      "Quvvat": "15W",
+      "Ulanish": "Qi standart",
+      "LED indikator": "Bor",
+      "Og'irligi": "250 g"
+    }
   }
 ]
