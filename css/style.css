@@ -1268,3 +1268,22 @@ input[type="radio"] {
     display: none;
   }
 }
+.section-head h1 {
+  margin-top: 6px;
+  font-size: 34px;
+}
+
+.section-head h1::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 14px;
+  border-radius: 2px;
+  background: var(--gold-grad);
+}
+a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
